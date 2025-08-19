@@ -28,8 +28,7 @@ Built using Vite, this app is fast, lightweight, and integrates the OpenCage Geo
 * 🔄 Automatically update the map when a new location is searched
 
 ---
-
-## 📁 Project Structure
+📁 Project Structure
 
 
 🧪 Setup Instructions
@@ -43,7 +42,7 @@ cd location-finder
 
 2. Install dependencies
 
-bash
+--bash
 npm install
 
 
@@ -54,12 +53,12 @@ npm install
 
 4. Create `.env` file in root
 
-.env
+--.env
 VITE_OPENCAGE_API_KEY=your_opencage_api_key_here
 
 5. Start development server
 
-bash
+--bash
 npm run dev
 
 
@@ -86,5 +85,3 @@ Docs: [https://opencagedata.com/api](https://opencagedata.com/api)
 * Support dark mode
 
 
-
-Let me know your GitHub username if you'd like me to help you push this live! Or I can generate a full working `README.md` file to download.
